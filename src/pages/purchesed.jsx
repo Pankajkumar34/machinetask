@@ -1,23 +1,3 @@
-// const purchasedItems = [
-//   {
-//     id: "ORD-1001",
-//     productName: "Wireless Headphones",
-//     image: "https://via.placeholder.com/120",
-//     price: 2499,
-//     qty: 1,
-//     status: "Delivered",
-//     date: "2025-09-28"
-//   },
-//   {
-//     id: "ORD-1002",
-//     productName: "Smart Watch",
-//     image: "https://via.placeholder.com/120",
-//     price: 3999,
-//     qty: 2,
-//     status: "Processing",
-//     date: "2025-09-29"
-//   }
-// ];
 
 import { useEffect, useState } from "react";
 
